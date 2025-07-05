@@ -6,14 +6,18 @@ import Services from "./sections/home/Services";
 import Testimonials from "./sections/home/Testimonials";
 import WhoWeAre from "./sections/home/WhoWeAre";
 import WhyChooseUs from "./sections/home/WhyChooseUs";
-
+import RollingText from './components/RollingText'
+import AnimatedTestimonials from "./components/AnimatedTestimonials";
 export default function HomePage() {
+  
   return (
     <div>
     <div className="new-banner">
     <div className="overlay-box">
     <div className="overlay-box-left">
-    <h3>Transform Your Bathroom Into a <span>Modern Sanctuary</span></h3>
+    <h3>Transform Your Bathroom Into a <span>
+    <RollingText/>
+     </span></h3>
 {/* <h4>Expert Bathroom Refurbishment Services You Can Trust</h4> */}
 <p>Welcome to our world of bathroom remodels! We are more than just a bathroom remodeler; we are your collaborators in creating the bathroom of your dreams. Say goodbye to old places and hello to comfort and style!</p>
   <button >Contact Us</button>
@@ -57,7 +61,7 @@ export default function HomePage() {
 <img src="/b2.jpg"/>
       </div>
        <div className="who-we-are-right">
-<h4 className="text-sm font-semibold text-gray-600 uppercase">
+<h4 className="text-sm font-semibold text-gray-600 uppercase text-[#6293EE]" >
           Who We Are
         </h4>
         <h2 className="text-3xl font-bold text-gray-800">
@@ -85,32 +89,39 @@ export default function HomePage() {
 <div className="why-boxs">
 <div className="why-box">
 <div className="why-box-circle">
-<i class="bi bi-shield-check"></i>
+<img src="./icon1.png"/>
 </div>
 <h4>Licensed & Insured</h4>
 </div>
 <div className="why-box">
 <div className="why-box-circle">
-<i class="bi bi-shield-check"></i>
+<img src="./icon2.png"/>
+
 </div>
 <h4>Reliable</h4>
 </div>
 <div className="why-box">
 <div className="why-box-circle">
-<i class="bi bi-shield-check"></i>
+<img src="./icon3.png"/>
+
 </div>
 <h4>High-quality products</h4>
 </div>
 <div className="why-box">
 <div className="why-box-circle">
-<i class="bi bi-shield-check"></i>
+<img src="./icon4.png"/>
+
 </div>
 <h4>Free quote</h4>
 </div>
 </div>
       </div>
       <Services />
-      <Testimonials />
+      {/* <Testimonials /> */}
+      <div className="test-div">
+
+      <AnimatedTestimonials/>
+      </div>
       <Locations />
       <FAQSection />
       <div className="form-div">
