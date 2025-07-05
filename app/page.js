@@ -19,7 +19,7 @@ export default function HomePage() {
     <RollingText/>
      </span></h3>
 {/* <h4>Expert Bathroom Refurbishment Services You Can Trust</h4> */}
-<p>Welcome to our world of bathroom remodels! We are more than just a bathroom remodeler; we are your collaborators in creating the bathroom of your dreams. Say goodbye to old places and hello to comfort and style!</p>
+{/* <p>Welcome to our world of bathroom remodels! We are more than just a bathroom remodeler; we are your collaborators in creating the bathroom of your dreams. Say goodbye to old places and hello to comfort and style!</p> */}
   <button >Contact Us</button>
     </div>
         <div className="overlay-box-right">
@@ -118,6 +118,9 @@ export default function HomePage() {
       </div>
       <Services />
       {/* <Testimonials /> */}
+      <div className="test-heading">
+<h3>Our Clients <span>Speack for Us</span></h3>
+      </div>
       <div className="test-div">
 
       <AnimatedTestimonials/>
