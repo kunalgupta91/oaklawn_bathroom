@@ -139,6 +139,7 @@ const AnimatedTestimonials = () => {
             <p className="designation">{testimonials[activeIndex].designation}</p>
             <p className="quote" ref={quoteRef}></p>
           </div>
+          <br/>
           <div className="arrow-buttons">
             <button className="arrow-button prev-button" onClick={() => handleManualSwitch(-1)}>
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
