@@ -22,7 +22,7 @@ const GalleryComponent = () => {
   return (
     <div className="flex flex-col items-center px-[4vw] md:px-[3vw] py-[6vw]">
       <h2 className="text-3xl font-semibold mb-4">Gallery</h2>
-      <div className="flex flex-wrap justify-center gap-4">
+      {/* <div className="flex flex-wrap justify-center gap-4">
         {categories.map((category) => (
           <button
             key={category}
@@ -36,7 +36,7 @@ const GalleryComponent = () => {
             {category}
           </button>
         ))}
-      </div>
+      </div> */}
       <Carousel />
     </div>
   );

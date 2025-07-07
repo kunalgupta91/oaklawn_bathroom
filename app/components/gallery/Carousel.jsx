@@ -4,16 +4,16 @@ import { useRouter } from "next/navigation";
 import React, { useState, useEffect } from "react";
 
 const images = [
-  "/1.png",
-  "/1.png",
-  "/1.png",
-  "/1.png",
-  "/1.png",
-  "/1.png",
-  "/1.png",
-  "/1.png",
-  "/1.png",
-  "/1.png",
+  "/g2.jpg",
+  "/g1.jpg",
+  "/g3.jpg",
+  "/g4.jpg",
+  "/g5.jpg",
+  "/g6.jpg",
+  "/g7.jpg",
+  "/g8.jpg",
+
+
 ];
 
 const Carousel = () => {

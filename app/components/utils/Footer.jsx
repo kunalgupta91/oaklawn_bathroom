@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -54,7 +55,9 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10 px-[4vw] md:px-[2vw] py-4 text-white/50 flex flex-col md:flex-row justify-between">
-        <span>© 2025 All Rights Reserved</span>
+        <span>© 2025 All Rights Reserved.Designed and Developed by <Link href="https://strixdigital.in/">
+      Strix Digital
+    </Link></span>
         <div className="flex gap-4 mt-2 md:mt-0">
           <a href="#">Privacy Policy</a>
           <a href="#">Terms & Conditions</a>

@@ -2,6 +2,7 @@ import React from "react";
 import AboutHero from "../components/utils/ReusableHero";
 import GalleryComponent from "../components/gallery/GalleryComponent";
 import ProductsComponent from "../components/gallery/ProductsComponent";
+import GalleryGrid from "../components/GalleryGrid";
 
 const GalleryPage = () => {
   return (
@@ -13,8 +14,9 @@ const GalleryPage = () => {
         }
         button={"Contact Us"}
       />
+     
       <GalleryComponent />
-      <ProductsComponent />
+      {/* <ProductsComponent /> */}
     </div>
   );
 };
