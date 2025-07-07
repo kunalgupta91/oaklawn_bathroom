@@ -15,17 +15,27 @@ export default function Locations() {
         <div className="flex flex-col lg:flex-row justify-between items-start gap-5 md:gap-12 w-full mt-4 md:mt-12">
           <div className="md:w-7/12">
             <p className="text-gray-600 text-start text-lg mb-2 md:mb-4">
-              Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus
-              ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.
+             Proudly serving Oak Lawn and surrounding southwest Chicago suburbs—including Chicago Ridge, Hometown, Worth, Burbank, Alsip, Evergreen Park, Bridgeview, Merrionette Park, and Hickory Hills—with expert and reliable bathroom remodeling services.
             </p>
-            <ul className="text-left grid grid-cols-2 space-y-2 text-lg">
-              {Array.from({ length: 8 }).map((_, i) => (
-                <li key={i} className="flex items-center gap-2 text-gray-600">
-                  <span className="text-red-500">📍</span>
-                  Location {i + 1}
-                </li>
-              ))}
-            </ul>
+            <ul className="text-left grid grid-cols-2 gap-y-2 text-lg">
+  {[
+    "Oak Lawn",
+    "Chicago Ridge",
+    "Hometown",
+    "Worth",
+    "Burbank",
+    "Alsip",
+    "Evergreen Park",
+    "Bridgeview",
+    "Merrionette Park",
+    "Hickory Hills"
+  ].map((location, i) => (
+    <li key={i} className="flex items-center gap-2 text-gray-600">
+      <span className="text-red-500">📍</span>
+      {location}
+    </li>
+  ))}
+</ul>
           </div>
             <Image
             width={10000}
