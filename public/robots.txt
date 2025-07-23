@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.oaklawnbathroomremodel.com/sitemap.xml
+
+# Optional: Improve crawl performance
+Host: https://www.oaklawnbathroomremodel.com

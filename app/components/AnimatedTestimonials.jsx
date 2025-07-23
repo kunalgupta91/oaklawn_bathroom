@@ -9,7 +9,8 @@ const testimonials = [
     name: "Jessica P.",
     designation: "Restaurant Critic",
     src:
-      "https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?q=80&w=1368&auto=format&fit=crop&ixlib=rb-4.0.3"
+            "/test (2).jpg"
+
   },
   {
     quote:
@@ -17,15 +18,16 @@ const testimonials = [
     name: "Henry E.",
     designation: "Frequent Visitor",
     src:
-      "https://images.unsplash.com/photo-1628749528992-f5702133b686?q=80&w=1368&auto=format&fit=crop&ixlib=rb-4.0.3"
+            "/test (3).jpg"
+
   },
   {
     quote:
       "I was hesitant to start a bathroom remodel project, but their team made the process smooth and stress-free. Their team was professional, communicative, and respectful of my home. The end result? A stunning bathroom that perfectly reflects my style and needs. I highly recommend their services to anyone considering a remodel.",
-    name: "Martina Edelweist",
+    name: "Joy Edelweist",
     designation: "Satisfied Customer",
     src:
-      "https://images.unsplash.com/photo-1524267213992-b76e8577d046?q=80&w=1368&auto=format&fit=crop&ixlib=rb-4.0.3"
+      "/test (1).jpg"
   }
 ];
 

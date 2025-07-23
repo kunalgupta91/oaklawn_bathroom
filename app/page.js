@@ -68,7 +68,7 @@ export default function HomePage() {
           An Experienced & Reliable Team
         </h2>
         <p className="text-gray-600 text-lg">
-          Aurora Bathroom Remodel Pros is a team of skilled and dependable
+         Oaklawn Bathroom Remodel Pros is a team of skilled and dependable
           professionals committed to renovating bathrooms with accuracy, beauty,
           and care. With years of industry experience, we bring together
           professional designers, craftspeople, and project managers who will

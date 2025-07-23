@@ -35,8 +35,8 @@ export default function Footer() {
         <div>
           <h3 className="font-semibold text-xl md:text-2xl mb-2">Contact</h3>
           <ul className="space-y-1 text-white/80">
-            <li>📞 +91 1234567890</li>
-            <li>📧 abc@gmail.com</li>
+            <li>📞 +17733798474</li>
+            <li>📧 Oaklawnbathroomremodel@gmail.com</li>
             <li>📍 Oak Lawn, IL</li>
           </ul>
         </div>
