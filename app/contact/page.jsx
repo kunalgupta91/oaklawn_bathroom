@@ -26,7 +26,7 @@ const ContactSection = () => {
       <div className="relative z-10 w-[80vw] mx-auto grid md:grid-cols-2 gap-8 items-center">
         {/* Left - Info */}
         <div className="space-y-[3vw]">
-          <ContactInfoItem Icon={Phone} label="Phone" value="+17733798474" />
+          <ContactInfoItem Icon={Phone} label="Phone" value="+1 773-378-9922" />
           <ContactInfoItem Icon={Mail} label="Email" value="Oaklawnbathroomremodel@gmail.com" />
           <ContactInfoItem Icon={MapPin} label="Address" value="Oak Lawn, IL" />
         </div>
