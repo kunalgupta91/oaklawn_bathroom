@@ -48,8 +48,13 @@ const ContactInfoItem = ({ Icon, label, value }) => {
         <Icon />
       </div>
       <div>
-        <p className="text-gray-300">{label}</p>
-        <p className="text-lg text-white font-medium">{value}</p>
+   <p className="text-white text-[15px] sm:text-[16px] md:text-[18px] lg:text-[20px] font-semibold">
+  {label}
+</p>
+<p className="text-white text-[15px] sm:text-[15px] md:text-[24px] lg:text-[25px] font-medium">
+  <b>{value}</b>
+</p>
+
       </div>
     </div>
   );
