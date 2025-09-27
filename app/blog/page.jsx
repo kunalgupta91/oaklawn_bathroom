@@ -40,7 +40,13 @@ export default function Page() {
  <AboutHero
         heading={"Blogs"}
         description={"Trusted Bathroom Remodeling Experts in Your City"}
-        button={"Contact Us"}
+       button={
+        <Link href="/contact">
+          <button >
+            Contact Us
+          </button>
+        </Link>
+      }
       />
   <div className="blog-section">
       {blogs.map((blog) => (

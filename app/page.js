@@ -8,6 +8,7 @@ import WhoWeAre from "./sections/home/WhoWeAre";
 import WhyChooseUs from "./sections/home/WhyChooseUs";
 import RollingText from './components/RollingText'
 import AnimatedTestimonials from "./components/AnimatedTestimonials";
+import Link from "next/link";
 export default function HomePage() {
   
   return (
@@ -20,7 +21,10 @@ export default function HomePage() {
      </span></h3>
 {/* <h4>Expert Bathroom Refurbishment Services You Can Trust</h4> */}
 {/* <p>Welcome to our world of bathroom remodels! We are more than just a bathroom remodeler; we are your collaborators in creating the bathroom of your dreams. Say goodbye to old places and hello to comfort and style!</p> */}
+<Link href="/contact">
+
   <button >Contact Us</button>
+</Link>
     </div>
         <div className="overlay-box-right">
 

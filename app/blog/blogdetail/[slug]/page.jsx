@@ -1,4 +1,5 @@
 import AboutHero from "@/app/components/utils/ReusableHero";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 const blogs = {
@@ -108,7 +109,13 @@ export default function Page({ params }) {
     <>
       <AboutHero
         heading={blog.title}
-        button={"More Blogs"}
+        button={
+        <Link href="/blog">
+          <button >
+           More Blogs
+          </button>
+        </Link>
+      }
       />
       <div className="p-8  mx-auto">
         <h1 className="text-4xl font-bold mb-6">{blog.title}</h1>
