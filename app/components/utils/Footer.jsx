@@ -44,22 +44,49 @@ export default function Footer() {
           <h3 className="font-semibold text-xl md:text-2xl mb-2">
             Quick Links
           </h3>
-          <ul className="space-y-1 text-white/80">
-            <li>Home</li>
-            <li>About</li>
-            <li>Services</li>
-            <li>Gallery</li>
-            <li>Testimonials</li>
-            <li>Contact Us</li>
-          </ul>
+          
+
+<ul className="space-y-1 text-white/80">
+  <li>
+    <Link href="/" className="hover:text-white transition">
+      Home
+    </Link>
+  </li>
+  <li>
+    <Link href="/about" className="hover:text-white transition">
+      About
+    </Link>
+  </li>
+  <li>
+    <Link href="/services" className="hover:text-white transition">
+      Services
+    </Link>
+  </li>
+  <li>
+    <Link href="/gallery" className="hover:text-white transition">
+      Gallery
+    </Link>
+  </li>
+  <li>
+    <Link href="/blog" className="hover:text-white transition">
+      Blogs
+    </Link>
+  </li>
+  <li>
+    <Link href="/contact" className="hover:text-white transition">
+      Contact Us
+    </Link>
+  </li>
+</ul>
+
         </div>
       </div>
       <div className="border-t border-white/10 px-[4vw] md:px-[2vw] py-4 text-white/50 flex flex-col md:flex-row justify-between">
         <span>© 2025 All Rights Reserved.Designed and Developed by <Link href='https://strixdigital.in/'>Strix Digital</Link> </span>
-        <div className="flex gap-4 mt-2 md:mt-0">
+        {/* <div className="flex gap-4 mt-2 md:mt-0">
           <a href="#">Privacy Policy</a>
           <a href="#">Terms & Conditions</a>
-        </div>
+        </div> */}
       </div>
     </footer>
   );
