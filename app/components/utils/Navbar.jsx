@@ -16,7 +16,9 @@ export default function Navbar() {
     { name: "About", href: "/about" },
     { name: "Services", href: "/services" },
     { name: "Gallery", href: "/gallery" },
-    { name: "Testimonials", href: "/testimonials" },
+    // { name: "Testimonials", href: "/testimonials" },
+    { name: "Blog", href: "/blog" },
+
     { name: "Contact Us", href: "/contact" },
   ];
 
