@@ -65,6 +65,58 @@ export default function Page() {
         </div>
       ))}
     </div>
+    
+    <section className="seo-links text-sm text-gray-700 mt-12 px-6 max-w-4xl mx-auto">
+        <p>
+          For expert{' '}
+          <a
+            href="https://www.bathroomremodelingdelaware.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 underline"
+          >
+            bathroom remodeling
+          </a>{' '}
+          services, explore top-rated professionals in Delaware. You can also find trusted{' '}
+          <a
+            href="https://www.lakewoodkitchenandbathremodeling.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 underline"
+          >
+            bathroom remodeling
+          </a>{' '}
+          experts in Lakewood or{' '}
+          <a
+            href="https://www.picoriverakitchenandbathremodeling.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 underline"
+          >
+            bathroom remodeling
+          </a>{' '}
+          specialists in Pico Rivera. Homeowners near Pomona can check{' '}
+          <a
+            href="https://www.pomonakitchenandbathremodeling.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 underline"
+          >
+            bathroom remodeling
+          </a>{' '}
+          solutions, and if you’re looking to upgrade your shower area, explore{' '}
+          <a
+            href="https://www.hammondbathremodel.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 underline"
+          >
+            Shower Remodel
+          </a>{' '}
+          services for a modern, stylish look.
+        </p>
+      </section>
+      
     </>
   );
 }
